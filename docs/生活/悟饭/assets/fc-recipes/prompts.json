@@ -16,6 +16,10 @@
     {
       "file": "tomato-beef-stew.png",
       "prompt": "Use case: illustration-story\nAsset type: Chinese family recipe Markdown food illustration, one dish per image.\nPrimary request: 番茄土豆胡萝卜炖牛肋条：浅陶碗中红润番茄炖汤，明显的大块牛肋条肉、金黄土豆块、少量橙色胡萝卜，柔软番茄块，丰盛温暖。\nStyle/medium: refined hand-painted watercolor and gouache cookbook illustration, recognizable appetizing ingredients, soft natural shading, subtle paper texture.\nComposition/framing: square composition, three-quarter overhead view, single complete dish centered with generous margins, consistent ivory background and simple white/cream ceramics across the series.\nLighting/mood: warm daylight, calm welcoming home kitchen feeling.\nConstraints: no text, no letters, no numbers, no watermark, no hands, no additional dishes, no decorative raw ingredients outside the plate. Not a collage."
+    },
+    {
+      "file": "yangzhi-mango.png",
+      "prompt": "Use case: illustration-story\nAsset type: Chinese family recipe Markdown food illustration, one dessert per image.\nPrimary request: 杨枝甘露：透明玻璃甜品碗中，金黄芒果泥铺底，椰浆淡奶层，碗底透明西米，表面撒芒果丁与粉红西柚果肉瓣，少量冰块，清甜诱人。\nStyle/medium: refined hand-painted watercolor and gouache cookbook illustration, recognizable appetizing ingredients, soft natural shading, subtle paper texture.\nComposition/framing: square composition, three-quarter overhead view, single complete dessert centered with generous margins, consistent ivory background and simple white/cream ceramics across the series.\nLighting/mood: warm daylight, calm welcoming home kitchen feeling.\nConstraints: no text, no letters, no numbers, no watermark, no hands, no additional dishes, no decorative raw ingredients outside the plate. Not a collage."
     }
   ]
 }
