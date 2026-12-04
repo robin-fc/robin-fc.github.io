@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 418" role="img" aria-labelledby="title">
+  <title id="title">职业定位</title>
+  <rect x="0" y="0" width="640" height="418" rx="20" fill="#101b2a"/>
+  <g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#edf4fa">
+  <text x="32" y="57" font-size="30" font-weight="700">职业定位</text>
+  <text x="32" y="88" font-size="19" fill="#b9cad9">帮中小企业实现 AI 驱动的数字化</text>
+  <rect x="32" y="112" width="176" height="148" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="120" y="147" font-size="20" text-anchor="middle" fill="#69dfcf" font-weight="700">帮助谁？</text>
+  <text x="120" y="177" font-size="18" text-anchor="middle">中小企业</text>
+  <text x="120" y="204" font-size="18" text-anchor="middle" fill="#b9cad9">教育 / 餐饮</text>
+  <text x="120" y="231" font-size="18" text-anchor="middle" fill="#b9cad9">家居 / 零售</text>
+  <rect x="232" y="112" width="176" height="148" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="320" y="147" font-size="20" text-anchor="middle" fill="#69dfcf" font-weight="700">怎么帮？</text>
+  <text x="320" y="177" font-size="18" text-anchor="middle">先搭规范</text>
+  <text x="320" y="204" font-size="18" text-anchor="middle" fill="#b9cad9">再上 AI</text>
+  <text x="320" y="231" font-size="18" text-anchor="middle" fill="#b9cad9">最后部署</text>
+  <rect x="432" y="112" width="176" height="148" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="520" y="147" font-size="20" text-anchor="middle" fill="#69dfcf" font-weight="700">产出什么？</text>
+  <text x="520" y="177" font-size="18" text-anchor="middle">标准化网站</text>
+  <text x="520" y="204" font-size="18" text-anchor="middle" fill="#b9cad9">+ AI 客服</text>
+  <text x="520" y="231" font-size="18" text-anchor="middle" fill="#b9cad9">+ 自动化运维</text>
+  <path d="M214 185H225M221 181L225 185L221 189M414 185H425M421 181L425 185L421 189" fill="none" stroke="#69dfcf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="32" y="280" width="576" height="72" rx="14" fill="#1b3b42"/>
+  <text x="320" y="309" font-size="21" text-anchor="middle" fill="#69dfcf" font-weight="700">核心竞争力 = 懂业务的 AI 落地能力</text>
+  <text x="320" y="336" font-size="17" text-anchor="middle" fill="#b9cad9">不是最强的程序员，也不是最会卖的人</text>
+  <text x="320" y="387" font-size="17" text-anchor="middle" fill="#b9cad9">关键词：规范化、可复制、低沟通密度、高杠杆</text>
+  </g>
+</svg>
