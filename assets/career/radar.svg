@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title">
+  <title id="title">能力雷达图</title>
+  <rect x="0" y="0" width="640" height="520" rx="20" fill="#101b2a"/>
+  <g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#edf4fa">
+  <text x="32" y="57" font-size="30" font-weight="700">能力雷达图</text>
+  <polygon points="320,231 347,250 337,282 303,282 293,250" fill="none" stroke="#355062"/>
+  <polygon points="320,202 374,241 353,305 287,305 266,241" fill="none" stroke="#355062"/>
+  <polygon points="320,174 401,233 370,328 270,328 239,233" fill="none" stroke="#355062"/>
+  <polygon points="320,145 428,224 387,351 253,351 212,224" fill="none" stroke="#355062"/>
+  <polygon points="320,117 455,215 403,374 237,374 185,215" fill="none" stroke="#355062"/>
+  <line x1="320" y1="259" x2="320" y2="117" stroke="#355062"/>
+  <line x1="320" y1="259" x2="455" y2="215" stroke="#355062"/>
+  <line x1="320" y1="259" x2="403" y2="374" stroke="#355062"/>
+  <line x1="320" y1="259" x2="237" y2="374" stroke="#355062"/>
+  <line x1="320" y1="259" x2="185" y2="215" stroke="#355062"/>
+  <polygon points="320,160 428,224 378,339 278,316 252,237" fill="#69dfcf" fill-opacity=".22" stroke="#69dfcf" stroke-width="2"/>
+  <circle cx="320" cy="160" r="4" fill="#69dfcf"/>
+  <circle cx="428" cy="224" r="4" fill="#69dfcf"/>
+  <circle cx="378" cy="339" r="4" fill="#69dfcf"/>
+  <circle cx="278" cy="316" r="4" fill="#69dfcf"/>
+  <circle cx="252" cy="237" r="4" fill="#69dfcf"/>
+  <text x="320" y="94" font-size="19" text-anchor="middle">产品思维</text>
+  <text x="320" y="118" font-size="18" text-anchor="middle" fill="#69dfcf" font-weight="700">7</text>
+  <text x="474" y="206" font-size="19" text-anchor="start">系统规范</text>
+  <text x="474" y="230" font-size="18" text-anchor="start" fill="#69dfcf" font-weight="700">8</text>
+  <text x="442" y="416" font-size="19" text-anchor="middle">AI 杠杆</text>
+  <text x="442" y="440" font-size="18" text-anchor="middle" fill="#69dfcf" font-weight="700">7</text>
+  <text x="198" y="416" font-size="19" text-anchor="middle">技术深度</text>
+  <text x="198" y="440" font-size="18" text-anchor="middle" fill="#69dfcf" font-weight="700">5</text>
+  <text x="166" y="206" font-size="19" text-anchor="end">沟通表达</text>
+  <text x="166" y="230" font-size="18" text-anchor="end" fill="#69dfcf" font-weight="700">5</text>
+  <rect x="32" y="458" width="576" height="38" rx="14" fill="#192a3a"/>
+  <text x="320" y="483" font-size="16" text-anchor="middle" fill="#b9cad9">评分范围 1–10 · 基于实际工作表现自评</text>
+  </g>
+</svg>

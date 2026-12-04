@@ -4,7 +4,7 @@
   <title>FC的博客</title>
   <subtitle>记工作之要点，拾生活之点滴，存身边之故事，游思维之宫殿</subtitle>
   <icon>https://github.com/robin-fc/robin-fc.github.io/logo.svg</icon>
-  <updated>2026-12-03T09:32:28.473Z</updated>
+  <updated>2026-12-04T05:50:55.449Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.com/robin-fc/robin-fc.github.io/atom.xml"/>
   <link rel="alternate" href="https://github.com/robin-fc/robin-fc.github.io/"/>
@@ -344,6 +344,27 @@
     <published>2026-12-03T00:00:00.000Z</published>
   </entry>
   <entry>
+    <title type="text">未来五年职业规划思考</title>
+    <id>https://github.com/robin-fc/robin-fc.github.io/%E5%B7%A5%E4%BD%9C/%E9%9A%8F%E6%84%9F/%E6%9C%AA%E6%9D%A5%E4%BA%94%E5%B9%B4%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92%E6%80%9D%E8%80%83.html</id>
+    <link href="https://github.com/robin-fc/robin-fc.github.io/%E5%B7%A5%E4%BD%9C/%E9%9A%8F%E6%84%9F/%E6%9C%AA%E6%9D%A5%E4%BA%94%E5%B9%B4%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92%E6%80%9D%E8%80%83.html"/>
+    <updated>2026-12-04T05:49:38.000Z</updated>
+    <summary type="html"><![CDATA[<blockquote>
+<p>最近一直在思考一个核心问题：<strong>AI 冲击下，我本质上适合做什么？有什么东西是可以持续积累、越做越值钱的？</strong>
+经过这段时间的复盘和对话梳理，我终于有了清晰的答案。</p>
+</blockquote>
+<hr>
+<h2>一、现状：平稳地熬着</h2>
+<p>现在的状态用一句话形容是——<strong>平稳地熬着</strong>。</p>
+<p>乐观估计，5年之内会被AI淘汰；悲观一点，3年就开始焦虑。公司最近的事情刚交付完，难得有空闲下来认真想这件事。</p>
+<p>每个月家庭开支6000元，上有老下有小，主业不能丢，但也不想一辈子困在这种"等失业"的状态里。我想提前布局，给自己留一条退路。</p>]]></summary>
+    <content type="html"><![CDATA[<blockquote>
+<p>最近一直在思考一个核心问题：<strong>AI 冲击下，我本质上适合做什么？有什么东西是可以持续积累、越做越值钱的？</strong>
+经过这段时间的复盘和对话梳理，我终于有了清晰的答案。</p>
+</blockquote>
+]]></content>
+    <published>2026-12-03T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">模块 F：OI / 资金费率 / 链上资金流（衍生品结构）</title>
     <id>https://github.com/robin-fc/robin-fc.github.io/%E5%AD%A6%E4%B9%A0/%E9%87%8F%E5%8C%96/13-%E6%A8%A1%E5%9D%97F-OI%E4%B8%8E%E8%B5%84%E9%87%91%E8%B4%B9%E7%8E%87.html</id>
     <link href="https://github.com/robin-fc/robin-fc.github.io/%E5%AD%A6%E4%B9%A0/%E9%87%8F%E5%8C%96/13-%E6%A8%A1%E5%9D%97F-OI%E4%B8%8E%E8%B5%84%E9%87%91%E8%B4%B9%E7%8E%87.html"/>
@@ -396,59 +417,5 @@
 ]]></content>
     <category term="量化"/>
     <published>2026-12-02T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">模块 F：筹码与流动性池（筹码分布 / 订单簿 / 大户）</title>
-    <id>https://github.com/robin-fc/robin-fc.github.io/%E5%AD%A6%E4%B9%A0/%E9%87%8F%E5%8C%96/12-%E6%A8%A1%E5%9D%97F-%E7%AD%B9%E7%A0%81%E4%B8%8E%E6%B5%81%E5%8A%A8%E6%80%A7%E6%B1%A0.html</id>
-    <link href="https://github.com/robin-fc/robin-fc.github.io/%E5%AD%A6%E4%B9%A0/%E9%87%8F%E5%8C%96/12-%E6%A8%A1%E5%9D%97F-%E7%AD%B9%E7%A0%81%E4%B8%8E%E6%B5%81%E5%8A%A8%E6%80%A7%E6%B1%A0.html"/>
-    <updated>2026-11-20T08:29:00.000Z</updated>
-    <summary type="html"><![CDATA[
-<blockquote>
-<p>对应 01 总纲 模块 F 的 <strong>F1~F3</strong>。从「价/量/指标」走到「谁的钱、在哪个价位」——筹码与流动性是加密市场特有的富矿。</p>
-</blockquote>
-<figure><img src="/assets/quant/a19.svg" alt="筹码分布（成本分布）" tabindex="0" loading="lazy"><figcaption>筹码分布（成本分布）</figcaption></figure>
-<h2>F1 筹码分布（成本分布 / Volume by Price）</h2>
-<ul>
-<li><strong>定义</strong>：把历史成交按「价格」聚合（而非按时间），得到「每个价位的累计成交量」，即套牢盘/获利盘分布。</li>
-<li><strong>计算口径</strong>：<code>VBP(价) = Σ 该价位的成交量</code>（可按时间衰减权重）；筹码峰 = 峰值区。</li>
-<li><strong>常见用法</strong>：价在筹码峰下方 = 大量套牢盘抛压；突破密集区后回踩不破 = 支撑强；筹码越集中越健康。</li>
-<li><strong>坑与误区</strong>：筹码分布要<strong>跨所有交易所</strong>才全（单所严重偏）；衰减权重的半衰期是主观参数；插针会造出假密集区。</li>
-<li><strong>最小验证（BTC）</strong>：1d，统计「价从下往上突破 30 日筹码峰」后 N 根 vs「在峰下反弹」，看突破峰后的持续性。</li>
-</ul>]]></summary>
-    <content type="html"><![CDATA[
-<blockquote>
-<p>对应 01 总纲 模块 F 的 <strong>F1~F3</strong>。从「价/量/指标」走到「谁的钱、在哪个价位」——筹码与流动性是加密市场特有的富矿。</p>
-</blockquote>
-<figure><img src="/assets/quant/a19.svg" alt="筹码分布（成本分布）" tabindex="0" loading="lazy"><figcaption>筹码分布（成本分布）</figcaption></figure>
-<h2>F1 筹码分布（成本分布 / Volume by Price）</h2>
-<ul>
-<li><strong>定义</strong>：把历史成交按「价格」聚合（而非按时间），得到「每个价位的累计成交量」，即套牢盘/获利盘分布。</li>
-<li><strong>计算口径</strong>：<code>VBP(价) = Σ 该价位的成交量</code>（可按时间衰减权重）；筹码峰 = 峰值区。</li>
-<li><strong>常见用法</strong>：价在筹码峰下方 = 大量套牢盘抛压；突破密集区后回踩不破 = 支撑强；筹码越集中越健康。</li>
-<li><strong>坑与误区</strong>：筹码分布要<strong>跨所有交易所</strong>才全（单所严重偏）；衰减权重的半衰期是主观参数；插针会造出假密集区。</li>
-<li><strong>最小验证（BTC）</strong>：1d，统计「价从下往上突破 30 日筹码峰」后 N 根 vs「在峰下反弹」，看突破峰后的持续性。</li>
-</ul>
-<h2>F2 订单簿 / 流动性池（Order Book）</h2>
-<ul>
-<li><strong>定义</strong>：订单簿是「所有挂单」的实时快照；流动性池 = 某价位区间的挂单深度。</li>
-<li><strong>计算口径</strong>：买/卖挂单量、价差（best bid/ask）、深度（前 N 档累计）、订单流比（主动买/卖）。</li>
-<li><strong>常见用法</strong>：大挂单 = 潜在支撑/阻力（但可撤单）；订单流（taker 方向）判断真实买卖压力；「撤单」识别假单。</li>
-<li><strong>坑与误区</strong>：挂单可秒撤（spoofing 假单）；单所订单簿不代表全网；高频撤单使「大挂单」信号噪声大。</li>
-<li><strong>最小验证（BTC）</strong>：用「订单流比（主动买/卖）」做短线信号，统计后 N 分钟方向命中率；对照「价差」单独，看订单流是否更强。</li>
-</ul>
-<h2>F3 大户 / 链上 / 资金流</h2>
-<ul>
-<li><strong>定义</strong>：通过「大户地址/交易所净流入、链上转账、资金流（USD in/out）」识别「聪明钱」动向。</li>
-<li><strong>计算口径</strong>：交易所净流入 &gt; 0 = 币进交易所（偏卖压）；大户地址异动；资金费率与 OI（模块 F 下篇）。</li>
-<li><strong>常见用法</strong>：大量币进交易所 = 潜在抛压；大户持续净流入 + 价稳 = 吸筹嫌疑。</li>
-<li><strong>坑与误区</strong>：地址归属是「估计」不是确定（同一地址可能多个主体）；链上数据有滞后；「聪明钱」标签自我实现/噪声。</li>
-<li><strong>最小验证（BTC）</strong>：把「交易所净流入/流出」当领先指标，统计其与后 N 日收益的相关性；对照「随机基线」。</li>
-</ul>
-<h2>本篇小结</h2>
-<p>| 知识点 | 核心读盘点 | 失效场景 |
-|</p>
-]]></content>
-    <category term="量化"/>
-    <published>2026-12-01T00:00:00.000Z</published>
   </entry>
 </feed>

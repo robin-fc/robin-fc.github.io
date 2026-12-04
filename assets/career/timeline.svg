@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1167" role="img" aria-labelledby="title">
+  <title id="title">五年行动路线图</title>
+  <rect x="0" y="0" width="640" height="1167" rx="20" fill="#101b2a"/>
+  <g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#edf4fa">
+  <text x="32" y="57" font-size="30" font-weight="700">五年行动路线图</text>
+  <path d="M48 123V903" stroke="#355062" stroke-width="2"/>
+    <!-- 第 1 年 · 现在至 2027 年 -->
+  <circle cx="48" cy="123" r="6" fill="#69dfcf"/>
+  <rect x="72" y="88" width="536" height="229" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="96" y="128" font-size="20" fill="#69dfcf" font-weight="700">第 1 年 · 现在至 2027 年</text>
+  <text x="96" y="161" font-size="22" font-weight="700">稳住主业，优化工作流</text>
+  <text x="96" y="197" font-size="19" fill="#b9cad9">• 熟悉 AI 开发规范，让 AI 成为日常工作伙伴</text>
+  <text x="96" y="224" font-size="19" fill="#b9cad9">• 每年接 1～3 个项目，保持手感并沉淀通用模块</text>
+  <text x="96" y="251" font-size="19" fill="#b9cad9">• 记录 AI 提效案例，作为未来品牌素材</text>
+  <path d="M96 269H584" stroke="#355062"/>
+  <text x="96" y="298" font-size="19" fill="#69dfcf" font-weight="700">存款目标：6 个月生活费（约 4 万元）</text>
+    <!-- 第 2 年 · 2027–2028 年 -->
+  <circle cx="48" cy="374" r="6" fill="#69dfcf"/>
+  <rect x="72" y="339" width="536" height="229" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="96" y="379" font-size="20" fill="#69dfcf" font-weight="700">第 2 年 · 2027–2028 年</text>
+  <text x="96" y="412" font-size="22" font-weight="700">构建通用工具，小范围试水</text>
+  <text x="96" y="448" font-size="19" fill="#b9cad9">• 将项目中的 CMS 和权限模块做成可复用产品</text>
+  <text x="96" y="475" font-size="19" fill="#b9cad9">• 在朋友圈和社群分享案例，尝试获客</text>
+  <text x="96" y="502" font-size="19" fill="#b9cad9">• 测试一对一咨询，帮小企业制定 AI 使用方案</text>
+  <path d="M96 520H584" stroke="#355062"/>
+  <text x="96" y="549" font-size="19" fill="#69dfcf" font-weight="700">收入目标：副业月入稳定达到主业的 30%</text>
+    <!-- 第 3 年 · 2028–2029 年 -->
+  <circle cx="48" cy="625" r="6" fill="#69dfcf"/>
+  <rect x="72" y="590" width="536" height="256" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="96" y="630" font-size="20" fill="#69dfcf" font-weight="700">第 3 年 · 2028–2029 年</text>
+  <text x="96" y="663" font-size="22" font-weight="700">选最顺的方向，投入一半精力</text>
+  <text x="96" y="699" font-size="19" fill="#b9cad9">• 产品化：做标准化网站模板或订阅制工具箱</text>
+  <text x="96" y="726" font-size="19" fill="#b9cad9">• 服务化：聚焦细分行业的 AI 咨询与实施</text>
+  <text x="96" y="753" font-size="19" fill="#b9cad9">• 只做半标准化交付，控制沟通成本</text>
+  <text x="96" y="780" font-size="19" fill="#b9cad9">• 建立客户案例库</text>
+  <path d="M96 798H584" stroke="#355062"/>
+  <text x="96" y="827" font-size="19" fill="#69dfcf" font-weight="700">收入目标：副业月入达到主业的 60%</text>
+    <!-- 第 4–5 年 · 2029–2030 年 -->
+  <circle cx="48" cy="903" r="6" fill="#69dfcf"/>
+  <rect x="72" y="868" width="536" height="187" rx="14" fill="#192a3a" stroke="#355062"/>
+  <text x="96" y="908" font-size="20" fill="#69dfcf" font-weight="700">第 4–5 年 · 2029–2030 年</text>
+  <text x="96" y="941" font-size="22" font-weight="700">视结果选择跳槽、半职或全职自由职业</text>
+  <text x="96" y="977" font-size="19" fill="#b9cad9">• 产品跑通：全力做产品，争取获得被动收入</text>
+  <text x="96" y="1004" font-size="19" fill="#b9cad9">• 服务跑通：转为独立顾问，按小时收费</text>
+  <text x="96" y="1031" font-size="19" fill="#b9cad9">• 两条路都没跑通：带着经验和客户资源找机会</text>
+  <rect x="32" y="1077" width="576" height="58" rx="14" fill="#1b3b42"/>
+  <text x="320" y="1102" font-size="18" text-anchor="middle" fill="#69dfcf" font-weight="700">底线：无论选哪条路，都保留随时说「不」的能力</text>
+  <text x="320" y="1124" font-size="16" text-anchor="middle" fill="#b9cad9">这才是真正的安全感。</text>
+  </g>
+</svg>
