@@ -14,4 +14,29 @@ export default sidebar({
   ],
   // 专题区（独立侧边栏）
   // "/apps/topic/": "structure",
+
+  // 生活 · 悟饭（按文档顺序：菜谱 → 甜品 → 特调，各自按目录结构展开）
+  "/生活/悟饭/": [
+    {
+      text: "菜谱",
+      icon: "fa6-solid:utensils",
+      prefix: "菜谱/",
+      collapsible: true,
+      children: "structure",
+    },
+    {
+      text: "甜品",
+      icon: "fa6-solid:cake-candles",
+      prefix: "甜品/",
+      collapsible: true,
+      children: "structure",
+    },
+    {
+      text: "特调",
+      icon: "fa6-solid:martini-glass-citrus",
+      prefix: "特调/",
+      collapsible: true,
+      children: "structure",
+    },
+  ],
 });

@@ -75,19 +75,19 @@ export default navbar([
       {
         text: "悟饭",
         icon: "fa6-solid:utensils",
-        prefix: "悟饭",
+        link: "/生活/悟饭/菜谱/FC家的菜谱.md",
         children: [
           {
             text: "FC家的菜谱",
-            link: "FC家的菜谱.md",
+            link: "/生活/悟饭/菜谱/FC家的菜谱.md",
           },
           {
             text: "FC家的甜品",
-            link: "FC家的甜品.md",
+            link: "/生活/悟饭/甜品/FC家的甜品.md",
           },
           {
-            text: "FC家的饮料",
-            link: "FC家的特调.md",
+            text: "FC家的特调",
+            link: "/生活/悟饭/特调/FC家的特调.md",
           },
         ],
       },
